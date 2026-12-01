@@ -43,9 +43,9 @@
     {
       "key": "inflation",
       "label": "Inflation (y-on-y)",
-      "value": "3.23%",
-      "period": "Oct 2026",
-      "change": "▼ −0.05 pp vs Sep 2026 (3.28%)",
+      "value": "3.01%",
+      "period": "Nov 2026",
+      "change": "▼ −0.22 pp vs Oct 2026 (3.23%)",
       "dir": "positive",
       "src_label": "BPS release →",
       "src_url": "https://www.bps.go.id/id/pressrelease/2026/06/02/2579/inflasi-year-on-year--y-on-y--pada-mei-2026-sebesar-3-08-persen-.html"
@@ -73,9 +73,9 @@
     {
       "key": "ihpb",
       "label": "Wholesale Price Index (IHPB)",
-      "value": "112.84",
-      "period": "Oct 2026",
-      "change": "▲ +0.45 pts vs Sep 2026",
+      "value": "112.94",
+      "period": "Nov 2026",
+      "change": "▲ +0.10 pts vs Oct 2026",
       "dir": "negative",
       "src_label": "BPS release →",
       "src_url": "https://www.bps.go.id/en/statistics-table?subject=20"
@@ -123,9 +123,9 @@
     {
       "key": "fx",
       "label": "USD/IDR (reference rate)",
-      "value": "Rp18,395",
-      "period": "30 Nov 2026",
-      "change": "▲ +10.0% YTD vs Rp16,720",
+      "value": "Rp18,361",
+      "period": "1 Dec 2026",
+      "change": "▲ +9.8% YTD vs Rp16,720",
       "dir": "negative",
       "src_label": "Frankfurter (ECB) →",
       "src_url": "https://www.frankfurter.dev/"
@@ -153,9 +153,9 @@
     {
       "key": "ntp",
       "label": "Farmer's Terms of Trade (NTP)",
-      "value": "132.60",
-      "period": "Oct 2026",
-      "change": "▲ +1.49 pts vs Sep 2026",
+      "value": "132.84",
+      "period": "Nov 2026",
+      "change": "▲ +0.24 pts vs Oct 2026",
       "dir": "positive",
       "src_label": "BPS release →",
       "src_url": "https://www.bps.go.id/en/statistics-table?subject=22"
@@ -198,7 +198,6 @@
     },
     "inflation_monthly": {
       "labels": [
-        "Feb-26",
         "Mar-26",
         "Apr-26",
         "May-26",
@@ -206,10 +205,10 @@
         "Jul-26",
         "Aug-26",
         "Sep-26",
-        "Oct-26"
+        "Oct-26",
+        "Nov-26"
       ],
       "yoy": [
-        4.76,
         3.48,
         2.42,
         3.08,
@@ -217,7 +216,8 @@
         2.88,
         3.19,
         3.28,
-        3.23
+        3.23,
+        3.01
       ]
     },
     "trade_monthly": {
@@ -268,7 +268,6 @@
     },
     "fx": {
       "labels": [
-        "13 Nov",
         "16 Nov",
         "17 Nov",
         "18 Nov",
@@ -279,10 +278,10 @@
         "25 Nov",
         "26 Nov",
         "27 Nov",
-        "30 Nov"
+        "30 Nov",
+        "1 Dec"
       ],
       "rate": [
-        18245,
         18259,
         18271,
         18254,
@@ -293,7 +292,8 @@
         18341,
         18394,
         18378,
-        18395
+        18395,
+        18361
       ]
     },
     "birate": {
