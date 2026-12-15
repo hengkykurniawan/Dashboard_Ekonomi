@@ -123,8 +123,8 @@
     {
       "key": "fx",
       "label": "USD/IDR (reference rate)",
-      "value": "Rp18,417",
-      "period": "14 Dec 2026",
+      "value": "Rp18,416",
+      "period": "15 Dec 2026",
       "change": "▲ +10.1% YTD vs Rp16,720",
       "dir": "negative",
       "src_label": "Frankfurter (ECB) →",
@@ -268,7 +268,6 @@
     },
     "fx": {
       "labels": [
-        "27 Nov",
         "30 Nov",
         "1 Dec",
         "2 Dec",
@@ -279,10 +278,10 @@
         "9 Dec",
         "10 Dec",
         "11 Dec",
-        "14 Dec"
+        "14 Dec",
+        "15 Dec"
       ],
       "rate": [
-        18378,
         18395,
         18361,
         18412,
@@ -293,7 +292,8 @@
         18375,
         18382,
         18391,
-        18417
+        18417,
+        18416
       ]
     },
     "birate": {
